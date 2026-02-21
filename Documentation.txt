@@ -1,0 +1,123 @@
+1️⃣ Objective (Main Goal)
+The program compares:
+Traditional Machine Learning algorithms
+Logistic Regression
+Random Forest
+with a Proposed Deep Learning Model:
+👉 Adaptive Hybrid Neural Ensemble (AHNE)
+The comparison evaluates performance using multiple metrics.
+2️⃣ Dataset Used
+Balanced Dataset
+Uses Breast Cancer Wisconsin Dataset from sklearn.
+Binary classification dataset
+Cancer detection (Malignant vs Benign).
+Unbalanced Dataset
+Creates a synthetic dataset using:
+5000 samples
+20 features
+95% Class 0
+5% Class 1 (Fraud-like imbalance)
+This simulates real-world fraud detection problems.
+3️⃣ Data Preprocessing
+The code:
+Standardizes features using StandardScaler.
+Makes data mean = 0 and standard deviation = 1.
+Purpose:
+✅ Faster convergence
+✅ Better neural network performance.
+4️⃣ Data Splitting
+Each dataset is divided into:
+80% Training Data
+20% Testing Data
+Using Stratified Split:
+✅ Maintains class ratio balance.
+5️⃣ Existing Machine Learning Models
+Two baseline algorithms are trained:
+Logistic Regression
+Linear classification model.
+Random Forest
+Ensemble tree-based algorithm.
+6️⃣ Proposed Model — AHNE
+A Deep Learning Neural Network is created using TensorFlow.
+Architecture:
+Dense Layer (128 neurons)
+Dropout (Overfitting prevention)
+Dense Layer (64 neurons)
+Dropout
+Dense Layer (32 neurons)
+Output Sigmoid Layer.
+Features:
+✅ Binary classification.
+✅ Adam optimizer.
+✅ Binary crossentropy loss.
+Early stopping stops training when validation loss stops improving.
+7️⃣ Model Evaluation Metrics
+Each model is evaluated using:
+Accuracy
+Precision
+Recall
+F1 Score
+Cross Validation Accuracy
+Training Execution Time
+Memory Usage.
+8️⃣ Training Existing Models
+The function:
+evaluate_model()
+Does:
+Measures training time.
+Tracks memory usage.
+Trains model.
+Predicts results.
+Calculates evaluation metrics.
+Performs 5-fold cross validation.
+9️⃣ Training Proposed AHNE Model
+Deep Learning model:
+Trained for maximum 50 epochs.
+Uses validation split.
+Early stopping prevents overfitting.
+Predictions converted into class labels.
+🔟 Comparative Analysis
+Results stored in a dataframe showing:
+Accuracy comparison.
+Precision comparison.
+Recall comparison.
+F1 score comparison.
+Training time.
+Outputs comparative table.
+1️⃣1️⃣ Confusion Matrix Visualization
+For each model:
+Shows prediction correctness.
+Displays:
+True Positives
+False Positives
+True Negatives
+False Negatives.
+1️⃣2️⃣ ROC Curve
+Plots ROC curve comparing:
+Logistic Regression.
+Random Forest.
+AHNE Proposed Model.
+Shows classification capability.
+1️⃣3️⃣ Training Loss Curve
+Displays:
+Training loss.
+Validation loss.
+Used to analyze learning behaviour and overfitting.
+1️⃣4️⃣ Feature Importance
+Random Forest identifies:
+Which features are most important for prediction.
+Displayed as a bar chart.
+✅ Final Output
+The pipeline:
+✔ Loads datasets.
+✔ Preprocesses data.
+✔ Trains ML models.
+✔ Builds Deep Learning model.
+✔ Evaluates performance metrics.
+✔ Measures time and memory usage.
+✔ Generates confusion matrices.
+✔ Generates ROC curves.
+✔ Plots training loss.
+✔ Displays feature importance.
+Finally prints:
+Pipeline Completed Successfully
